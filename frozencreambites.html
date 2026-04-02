@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Frozen Cream Bites</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        body {
+            background: #cae7fb;
+            color: #333;
+        }
+        /* NAVBAR */
+        
+        nav {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 20px 8%;
+            background: white;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .mainlogo {
+            display: flex;
+            height: 60px;
+            padding: 0;
+        }
+        
+        .logo {
+            margin-left: 0;
+            font-size: 28px;
+            font-weight: bold;
+            color: #ff2f7d;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: .3s;
+        }
+        
+        nav a:hover {
+            color: #ff2f7d;
+        }
+        /* HERO */
+        
+        .hero {
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(135deg, #fe42bc, #f677ee, #ffd5ec);
+            padding: 20px;
+        }
+        
+        .hero h1 {
+            font-size: 60px;
+            color: white;
+            margin-bottom: 15px;
+        }
+        
+        .hero p {
+            font-size: 22px;
+            color: white;
+            margin-bottom: 30px;
+        }
+        
+        .btn {
+            padding: 14px 32px;
+            background: white;
+            color: #ff2f7d;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+            transition: .3s;
+        }
+        
+        .btn:hover {
+            background: #f6c224;
+            color: white;
+        }
+        /* SECTION */
+        
+        section {
+            padding: 80px 10%;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #f145bd;
+        }
+        /* PRODUCTS */
+        
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            transition: .4s;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .card img {
+            width: 100%;
+            border-radius: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .card h3 {
+            color: #ff2f7d;
+            margin-bottom: 10px;
+        }
+        /* ABOUT */
+        
+        .about {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: center;
+        }
+        
+        .about-text {
+            flex: 1;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+        
+        .about-img {
+            flex: 1;
+        }
+        
+        .about-img img {
+            width: 100%;
+            border-radius: 20px;
+        }
+        /* TESTIMONIALS */
+        
+        .testimonials {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .review {
+            background: white;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .review h4 {
+            color: #ff2f7d;
+            margin-bottom: 10px;
+        }
+        /* CTA */
+        
+        .cta {
+            background: linear-gradient(135deg, #ff2f7d, #ff7eb3);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        
+        .cta h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+        
+        .cta p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+        /* FOOTER */
+        
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+        }
+        
+        footer p {
+            opacity: 0.8;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <nav>
+        <div class="mainlogo"><img src="images\\logo2-removebg-preview.png" alt=""></div>
+
+        <div class="logo">FrozenCreamBites</div>
+
+        <ul>
+            <li><a href="# ">Home</a></li>
+            <li><a href="#menu ">Menu</a></li>
+            <li><a href="#about ">About</a></li>
+            <li><a href="#reviews ">Reviews</a></li>
+            <li><a href="#contact ">Contact</a></li>
+        </ul>
+
+    </nav>
+
+
+    <!-- HERO -->
+
+    <section class="hero ">
+
+        <div>
+            <h1>Frozen Cream Bites</h1>
+            <p>Sweet Moments • Cold Love • Happy Hearts 🍦</p>
+            <a href="#menu " class="btn ">Explore Flavors</a>
+        </div>
+
+    </section>
+
+
+
+    <!-- PRODUCTS -->
+
+    <section id="menu ">
+
+        <h2 class="section-title ">Our Trending Flavors</h2>
+
+        <div class="products ">
+
+            <div class="card ">
+                <img src="https://blogdolcevita.com/wp-content/uploads/2026/01/chocolate-lava-cake-with-ice-cream-gooey-center-683x1024.jpeg ">
+                <h3>Chocolate Lava</h3>
+                <p>Rich chocolate creamy delight</p>
+            </div>
+
+            <div class="card ">
+                <img src="https://www.recipetineats.com/uploads/2018/07/Strawberry-Ice-Cream-No-Churn_3b.jpg ">
+                <h3>Strawberry Romance</h3>
+                <p>Perfect flavor for couples</p>
+            </div>
+
+            <div class="card ">
+                <img src="https://rumkisgoldenspoon.com/wp-content/uploads/2021/06/Mango-icecream-585x585.jpg ">
+                <h3>Mango Magic</h3>
+                <p>Fresh summer mango ice cream</p>
+            </div>
+
+            <div class="card ">
+                <img src="https://veenaazmanov.com/wp-content/uploads/2019/05/Homemade-Oreo-Ice-Cream-4.jpg ">
+                <h3>Oreo Crunch</h3>
+                <p>Kids & youth favourite flavor</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ABOUT -->
+
+    <section id="about ">
+
+        <h2 class="section-title ">Our Story</h2>
+
+        <div class="about ">
+
+            <div class="about-text ">
+
+                <p>
+
+                    Frozen Cream Bites was created to bring smiles, love and sweet memories. Our goal is simple — create **the most delicious, creamy and Instagram-worthy ice cream experience** for youth, friends and couples. Every scoop is made with love, creativity and
+                    premium ingredients.
+
+                </p>
+
+                <br>
+
+                <p>
+
+                    Whether you're on a **date night**, hanging out with friends or just craving something sweet — Frozen Cream Bites is the perfect place.
+
+                </p>
+
+            </div>
+
+            <div class="about-img ">
+
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93 ">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- REVIEWS -->
+
+    <section id="reviews ">
+
+        <h2 class="section-title ">Customer Love ❤️</h2>
+
+        <div class="testimonials ">
+
+            <div class="review ">
+                <h4>Priya</h4>
+                <p>Best ice cream in the city! Perfect place for date nights.</p>
+            </div>
+
+            <div class="review ">
+                <h4>Rahul</h4>
+                <p>The Oreo Crunch is insane. Totally Instagram worthy!</p>
+            </div>
+
+            <div class="review ">
+                <h4>Sneha</h4>
+                <p>Lovely vibe, delicious ice cream and great ambience.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- CTA -->
+
+    <section class="cta ">
+
+        <h2>Come Taste Happiness 🍦</h2>
+
+        <p>Bring your friends, your love, and your sweet cravings.</p>
+
+        <a href="# " class="btn ">Visit Us Today</a>
+
+    </section>
+
+
+
+    <!-- CONTACT -->
+
+    <section id="contact ">
+
+        <h2 class="section-title ">Visit Us</h2>
+
+        <div style="text-align:center;font-size:20px;line-height:1.7 ">
+
+            <p>📍 Amravati, Maharashtra</p>
+            <p>📞 +91 9876543210</p>
+            <p>🕒 Open Everyday — 11 AM to 11 PM</p>
+
+        </div>
+
+    </section>
+
+
+
+    <footer>
+
+        <p>© 2026 Frozen Cream Bites • Made with 🍦 & ❤️</p>
+
+    </footer>
+
+</body>
+
+</html>
